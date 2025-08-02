@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Desafio 4 - Maior Número</title>
+</head>
+<body>
+  <h1>Qual número é maior?</h1>
+  <input type="number" id="n1" placeholder="Primeiro número">
+  <input type="number" id="n2" placeholder="Segundo número">
+  <button onclick="comparar()">Comparar</button>
+  <p id="resultado"></p>
+
+  <script>
+    function comparar() {
+      const n1 = parseFloat(document.getElementById("n1").value);
+      const n2 = parseFloat(document.getElementById("n2").value);
+      if (n1 > n2) {
+        document.getElementById("resultado").innerText = n1 + " é maior.";
+      } else if (n2 > n1) {
+        document.getElementById("resultado").innerText = n2 + " é maior.";
+      } else {
+        document.getElementById("resultado").innerText = "Os números são iguais.";
+   }
+    }
+  </script>
+</body>
+</html>
